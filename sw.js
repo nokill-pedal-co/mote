@@ -1,6 +1,6 @@
 // Mote service worker: keeps the game on the device so it opens with no signal at all.
 // build.py stamps VERSION, so every build gets a fresh cache and the old one is cleared out.
-const VERSION = '20261125-123526';
+const VERSION = '20261128-143758';
 const CACHE = 'mote-' + VERSION;
 const VOICE = 'mote-voice';        // the narrator's recordings outlive a new build
 const CORE = ['index.html', 'manifest.webmanifest', 'icons/icon-192.png', 'icons/icon-512.png', 'icons/apple-touch-icon.png'];
